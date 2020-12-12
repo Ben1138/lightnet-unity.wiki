@@ -1,3 +1,3 @@
-Welcome to the lightnet-unity wiki!
+Welcome to lightnet-unity!
 
-Test
+We will give you some guidance to get started with your network project. 
