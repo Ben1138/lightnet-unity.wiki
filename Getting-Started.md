@@ -1,1 +1,2 @@
-Test start 
+# Scripts of Interest
+Generally, you dont need to care much about underlying C# code but that you are aware what data needs to be serialized, and which not. The underlying c# Code is the management that all potential functions were handeled correctly. We highly recommend not to make any changes to NetWorkService
